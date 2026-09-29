@@ -6,6 +6,8 @@ Instalacion de Void Linux personal, con todo lo esencial para mi
      /dev/sda1 (/efi/boot) y /dev/sda2 (/)
 
 # Post-instalacion
+# Añadir Nonfree y Multilin repos
+     sudo xbps-install void-repo-nonfree void-repo-multilib void-repo-nonfree-multilib
 # Actualizar xbps y todos los paquetes
      sudo xbps-install -u xbps
      sudo xbps-install -Syu
