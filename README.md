@@ -18,8 +18,8 @@ Instalacion de Void Linux personal, con todo lo esencial para mi
 # Instalar Network Manager y habilitarlo
     sudo xbps-install NetworkManager
 ## Deshabilitar dhcpcd y wpa_supplicant antes de activar NM
-    sudo rm /etc/sv/dhcpcd /var/service/
-    sudo rm /etc/sv/wpa_supplicant /var/service/
+    sudo rm /var/service/dhcpcd
+    sudo rm /var/service/wpa_supplicant
 ## Habilitar NM
     sudo ln -s /etc/sv/NetworkManager /var/service/
 # Instalar seatd y turnstile
