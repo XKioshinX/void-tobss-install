@@ -9,6 +9,10 @@ Instalacion de Void Linux personal, con todo lo esencial para mi
 # Actualizar xbps y todos los paquetes
      sudo xbps-install -u xbps
      sudo xbps-install -Syu
+# Instalar drivers de Intel
+    sudo xbps-install mesa-dri vulkan-loader mesa-vulkan-intel intel-video-accel
+## Reinicia
+    sudo reboot
 # Instalar seatd y turnstile
     sudo xbps-install -S turnstile seatd
 ## Habilitar turnstile y seatd
