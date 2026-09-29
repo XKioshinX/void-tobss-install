@@ -1,2 +1,45 @@
 # void-tobss-install
 Instalacion de Void Linux personal, con todo lo esencial para mi
+
+# Instalacion base
+# Montar en /dev/sda
+     /dev/sda1 (/efi/boot) y /dev/sda2 (/)
+
+# Post-instalacion
+# Actualizar xbps y todos los paquetes
+     sudo xbps-install -u xbps
+     sudo xbps-install -Syu
+# Instalar seatd y turnstile
+    sudo xbps-install -S turnstile seatd
+## Habilitar turnstile y seatd
+    sudo ln -s /etc/sv/turnstiled /var/service/
+    sudo ln -s /etc/sv/seatd /var/service/
+#### Añadir usuario al grupo "_seatd"
+    sudo usermod -aG _seatd "usuario"
+# Instalar y configurar acpid
+    sudo xbps-install acpid
+## Habilitar acpid
+    sudo ln -s /etc/sv/acpid /var/service/
+## Editar /etc/acpi/handler.sh
+    sudo nano /etc/acpi/handler.sh
+Comentar o borrar la linea "shutdown -P now"
+# Instalar Pulseadio
+    sudo xbps-install pulseaudio alsa-plugins-pulseaudio pavucontrol alsa-utils
+## Editar /etc/pulse/client.conf
+    sudo nano /etc/pulse/client.conf
+Habilitar auto-spawn
+# Instalar Display manager y habilitarlo
+## Como preferencia, se usara Ly
+    sudo xbps-install ly
+## Habilitar Ly
+    sudo ln -s /etc/sv/ly /var/service/
+# Instalar XDG
+    sudo xbps-install xdg-desktop-portal xdg-desktop-portal-wlr
+# Instalar DE/WM (Niri en este caso)
+    sudo xbps-install niri fuzzel waybar
+## Habilitar dbus-run-session al inicio
+    sudo nano /usr/share/wayland-sessions/niri.desktop
+Añadir "dbus-run-session" en la seccion Exec
+# Reinicar
+    sudo reboot
+    
