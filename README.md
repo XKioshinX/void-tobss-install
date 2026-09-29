@@ -41,6 +41,8 @@ Habilitar auto-spawn
     sudo xbps-install xdg-desktop-portal xdg-desktop-portal-wlr
 # Instalar DE/WM (Niri en este caso)
     sudo xbps-install niri fuzzel waybar
+## (Opcional) Añadir "prefer-no-csd" en config.kdl
+
 ## Habilitar dbus-run-session al inicio
     sudo nano /usr/share/wayland-sessions/niri.desktop
 Añadir "dbus-run-session" en la seccion Exec
