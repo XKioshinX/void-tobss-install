@@ -15,6 +15,13 @@ Instalacion de Void Linux personal, con todo lo esencial para mi
     sudo xbps-install mesa-dri vulkan-loader mesa-vulkan-intel intel-video-accel
 ## Reinicia
     sudo reboot
+# Instalar Network Manager y habilitarlo
+    sudo xbps-install NetworkManager
+## Deshabilitar dhcpcd y wpa_supplicant antes de activar NM
+    sudo rm /etc/sv/dhcpcd /var/service/
+    sudo rm /etc/sv/wpa_supplicant /var/service/
+## Habilitar NM
+    sudo ln -s /etc/sv/NetworkManager /var/service/
 # Instalar seatd y turnstile
     sudo xbps-install -S turnstile seatd
 ## Habilitar turnstile y seatd
