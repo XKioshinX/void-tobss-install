@@ -20,8 +20,11 @@ Instalacion de Void Linux personal, con todo lo esencial para mi
 ## Deshabilitar dhcpcd y wpa_supplicant antes de activar NM
     sudo rm /var/service/dhcpcd
     sudo rm /var/service/wpa_supplicant
-## Habilitar NM
+## Habilitar NM y dbus
+    sudo ln -s /etc/sv/dbus /var/service/
     sudo ln -s /etc/sv/NetworkManager /var/service/
+### Conectarse a internet
+    sudo nmtui
 # Instalar seatd y turnstile
     sudo xbps-install -S turnstile seatd
 ## Habilitar turnstile y seatd
