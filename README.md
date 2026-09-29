@@ -40,7 +40,7 @@ Habilitar auto-spawn
 # Instalar XDG
     sudo xbps-install xdg-desktop-portal xdg-desktop-portal-wlr
 # Instalar DE/WM (Niri en este caso)
-    sudo xbps-install niri fuzzel waybar
+    sudo xbps-install niri fuzzel waybar foot
 ## (Opcional) Añadir "prefer-no-csd" en config.kdl
 
 ## Habilitar dbus-run-session al inicio
