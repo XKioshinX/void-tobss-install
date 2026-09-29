@@ -42,4 +42,9 @@ Habilitar auto-spawn
 Añadir "dbus-run-session" en la seccion Exec
 # Reinicar
     sudo reboot
+# Toques finales
+   ## Instalar swaybg (Fondos de pantalla), Thunar o Yazi
+       sudo xbps-install swaybg Thunar yazi
+   ### Ejecutar "swaybg -h" para ayuda    
+
     
